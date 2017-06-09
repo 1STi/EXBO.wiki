@@ -6,9 +6,9 @@ da versão final da Sprint 2, bem como as premissas e os riscos envolvidos."
 **2. Recursos**	
 		
 Analista de Teste / Testador		% de Alocação
-Paula Dutra
+
 ***
-		                     100%
+	Paula Dutra	                     100%
 		
 		
 **3. Escopo de Teste**		
