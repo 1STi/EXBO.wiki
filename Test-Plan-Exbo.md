@@ -1,5 +1,6 @@
 	
 **1. Introduction **
+
 This test plan is intended to identify what will or will not be part of the test scope of the final version of Sprint 2, as well as the assumptions and risks involved. "	
 		
 **2. Resources**	
@@ -10,20 +11,23 @@ Test Analyst / Tester		% of Allocation
 	Paula Dutra	                     100%
 		
 		
-**3. Test Scope**		
+**3. Test Scope**
+		
 "To handle the cases of students and backlog operator, to create test cases for the inclusion of documents and
 Get the app from the institution's operator. Android version only."		
 		
-**4. Fora do Escopo de Teste	**	
-Para esta versão, não será contemplado a versão para dispósitivos IOS.		
+**4. Out of Scope	**	
+
+For this version, it will not be contemplated the version for devices IOS.		
 		
-**5. Nova(s) Funcionalidade(s)**		
+**5. New features**		
 		
-Descrição da Feature	Profundidade dos Testes	
+Feature Description            Depth of Tests
 		
 		
-**6. Testes de Carga e de Performance	**	
-Não se aplica a essa sprint (2).		
+**6. Load and Performance Tests	**
+	
+Does not apply to this sprint (2).		
 		
 **7. UAT (User Acceptance Testing)**		
 Definir a profundidade dos testes de aceitação.		
