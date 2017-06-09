@@ -1,13 +1,14 @@
 	
-		
-****1. Introdução	****	
+**1. Introdução	**
 "Este plano de teste tem por objetivo identificar o que fará parte ou não do escopo de teste 
 da versão final da Sprint 2, bem como as premissas e os riscos envolvidos."		
 		
-****2. Recursos	**	**
+**2. Recursos**	
 		
 Analista de Teste / Testador		% de Alocação
-Paula Dutra		                     100%
+Paula Dutra
+***
+		                     100%
 		
 		
 **3. Escopo de Teste**		
