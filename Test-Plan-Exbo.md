@@ -1,7 +1,6 @@
 	
-**1. Introdução	**
-"Este plano de teste tem por objetivo identificar o que fará parte ou não do escopo de teste 
-da versão final da Sprint 2, bem como as premissas e os riscos envolvidos."		
+**1. Introduction **
+Este plano de teste tem por objetivo identificar o que fará parte ou não do escopo de teste da versão final da Sprint 2, bem como as premissas e os riscos envolvidos."		
 		
 **2. Recursos**	
 		
