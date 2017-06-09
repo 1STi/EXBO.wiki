@@ -30,24 +30,28 @@ Feature Description            Depth of Tests
 Does not apply to this sprint (2).		
 		
 **7. UAT (User Acceptance Testing)**		
-Definir a profundidade dos testes de aceitação.		
+
+Define the depth of acceptance tests.	
 		
-**8. Considerações de Infraestrutura**		
-Serão necessários Ambiente de teste íntegro e Dipositivo móvel com sistema operacional Android.		
+**8.Infrastructure Considerations**		
+
+Full test environment and Mobile device with Android operating system will be required.		
 		
-**9. Premissas**		
-"Massa de teste para execução do mesmo. Identificado como massa: CPF de alunos e candidatos, 
-código das Unidades, senhas para operadores."		
+**9. Premises**		
+
+Test mass for execution of the same Identified as mass: CPF of students and candidates, 
+Units code, passwords for operators.		
 		
-**10. Riscos**		
-Identificado os riscos do projeto DGA que poderão impactar na realização dos testes.		
+**10. Risks**	
+	
+Identified the risks of the Exbo project that may impact the performance of the tests.	
 		
-Risco	Impacto	Plano de Mitigação
-Sem ambiente de teste	Alto	"Testar em ambiente de
-desenvolvimento"
-Sem dispositivo móvel 	Alto	"Criar simulador virtual do 
-sistema operacional Android"
-"Não ter massa de teste 
-adequada aos cenários de teste"	Médio	"Criar massa de teste no 
-momento da execução dos
-casos de teste."
+**Risco	                   **Impacto	                   **Plano de Mitigação**
+***
+
+Sem ambiente de teste	     Alto	                 "Testar em ambiente de desenvolvimento"
+Sem dispositivo móvel 	     Alto	                 "Criar simulador virtual do sistema operacional Android" "Não ter massa de teste 
+                                                          adequada aos cenários de teste"
+	                     Médio	                  "Criar massa de teste no momento da execução dos casos de                                 teste."
+***
+
