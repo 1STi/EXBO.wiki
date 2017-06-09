@@ -2,17 +2,17 @@
 **1. Introduction **
 This test plan is intended to identify what will or will not be part of the test scope of the final version of Sprint 2, as well as the assumptions and risks involved. "	
 		
-**2. Recursos**	
+**2. Resources**	
 		
-Analista de Teste / Testador		% de Alocação
+Test Analyst / Tester		% of Allocation
 
 ***
 	Paula Dutra	                     100%
 		
 		
-**3. Escopo de Teste**		
-"Tratar os casos de alunos e operador do backlog, criar casos de teste para a inclusão de documentos e
-obter o app do operador da Instituição. Versão apenas para Android."		
+**3. Test Scope**		
+"To handle the cases of students and backlog operator, to create test cases for the inclusion of documents and
+Get the app from the institution's operator. Android version only."		
 		
 **4. Fora do Escopo de Teste	**	
 Para esta versão, não será contemplado a versão para dispósitivos IOS.		
