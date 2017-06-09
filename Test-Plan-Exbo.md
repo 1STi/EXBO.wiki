@@ -46,12 +46,16 @@ Units code, passwords for operators.
 	
 Identified the risks of the Exbo project that may impact the performance of the tests.	
 		
-**Risco	                   **Impacto	                   **Plano de Mitigação**
-***
+****Risco	                   **Impacto	                   **Plano de Mitigação****
+*******
 
-Sem ambiente de teste	     Alto	                 "Testar em ambiente de desenvolvimento"
-Sem dispositivo móvel 	     Alto	                 "Criar simulador virtual do sistema operacional Android" "Não ter massa de teste 
-                                                          adequada aos cenários de teste"
-	                     Médio	                  "Criar massa de teste no momento da execução dos casos de                                 teste."
-***
+**Sem ambiente de teste	     Alto	                 "Testar em ambiente de desenvolvimento"**
+**Sem dispositivo móvel 	     Alto	                 "Criar simulador virtual do sistema operacional Android" "Não ter massa de teste **
+                                                          **adequada aos cenários de teste"**
+	                     **Médio	                  "Criar massa de teste no momento da execução dos casos de                                 teste."**
+*******
+*******
 
+
+
+***
