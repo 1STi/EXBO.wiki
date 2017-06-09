@@ -1,6 +1,6 @@
 	
 **1. Introduction **
-Este plano de teste tem por objetivo identificar o que fará parte ou não do escopo de teste da versão final da Sprint 2, bem como as premissas e os riscos envolvidos."		
+This test plan is intended to identify what will or will not be part of the test scope of the final version of Sprint 2, as well as the assumptions and risks involved. "	
 		
 **2. Recursos**	
 		
